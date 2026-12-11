@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-real-estate-search-index",
+  "iv": "RaJ7j3-5Qgk9Z7SB",
+  "authTag": "RprRXke440bM4sKbe5-NEg",
+  "ciphertext": "FMyWzDSwYszRn72SyXYKTlhxgWbRTe3bwxudS9YqTF41dfZvYgiAhopnWohewh64N4PmRZqokXwZl4HtULw16oFMhCK7-4ErhAje4yoS4NnFVu5anE9YW95GXI_dn9LFeBcOQwX6HwLXdDa0mYE9CIHXO7dK1SUg4GUeI_JVpJ1Nk4SgcrzYqzr0UhiTyzSpTcojlbXrikoTnwWOJnkoDfzbiAJ2rWXa7_QgaJ2Jm-7KuEQS9-kWpnwpFQXnG0BmwUk4fb-HmJBexuYTe1aDz_H0j1F-hHGL52mExeUJxW8LnsOqg7kQteYNdiYL6cOQjeLFiE1kXPrr0qCK5WJfnV0sJKPNlQC7CDHtL9-ZzdyUxdDHyRyY6Yl6z1XtaIFXGYO8QwLIqVVPbMTgsA29Xumi6Y_a-DOMzeMGHzV3_1d7VS-ZEN-YR6SyXmJJVsmXeBSRIi_N3z5KbS_C3tAbonQGV-7dnXlB6MvzdyAtnlpIy3LaIvSfWDdo69fCfHIws6TKmrHq8xTfaVSxUXBDbyS8MS0HNZqBbYKz49dpcW9_PNHF3DQY2NXW2WY1Zohqf1tTkgdodD_iNLZ-JvG77RYMMvHtMbZgpy5WsvJfWM5ftY_KpxvrI0aUKnOq4NiFwvdrmm_htsjn1Lv5kK9BBlbcuH18_iFCjMQ63ZGNphMf5O8h8c7NlMd5KPKpIortIeyzJGnCA_FIZc2CK43v7WZBA7k7XPa3IgwT_TcWetKOmPp1HLRHBesVEuDqVJCIRU51dzqa05I9qg",
+  "encryptedAt": "2026-12-11T10:43:37.252Z"
+}
