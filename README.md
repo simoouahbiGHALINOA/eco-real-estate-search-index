@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏗️ 🔨 🔎 📚 🧰 🫒 🐺 Real Estate Search Index
+## 🏗️ Real Estate Search Index
 
-**About:** Python SQLite search index for properties, leases, work orders and records.
+**About 🔨:** Python SQLite search index for properties, leases, 🔎 work orders and records. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-search-index/](https://simoouahbighalinoa.github.io/eco-real-estate-search-index/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-search-index/](https://simoouahbighalinoa.github.io/eco-real-estate-search-index/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫒
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐺 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
